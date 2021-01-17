@@ -4,8 +4,5 @@ For this project we use Java language and Spring Boot framework, the documentati
 
 
 
-### Entitys
-* User
-* Training
-* Exercices
-
+### Diagram Class
+![diagramClass](https://github.com/gonLeo/poligym/blob/dev/assets/classDiagram.jpg)
