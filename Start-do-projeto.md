@@ -12,3 +12,6 @@ Run PoligymApplication class for startup the server api.
 
 ### Fourth step
 Enjoy your rest API 😄🤠
+
+
+### Error? See the section 
